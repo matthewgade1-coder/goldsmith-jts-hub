@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Goldsmith JTS Hub</title>
+<meta name="claude:search" content="A reference website for school staff about the Journey to Success process: what stays the same and what changes, grade-level Exhibition of Learning dates, the 5th grade Defense of Learning schedule and rubric, and a teacher directory linking to student artifact folders. Styled in green and gold with a serif headline and clean cards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -183,6 +184,11 @@
   .work-embed iframe { width: 100%; height: 560px; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
   .rubric-card { max-width: 760px; }
   .work-note { font-size: 13px; color: var(--ink-soft); margin: 14px 0 0; }
+  .scorer-heading { font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; font-weight: 600; margin: 26px 0 10px; color: var(--ink); }
+  .scorer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+  .scorer-list { list-style: none; margin: 0; padding: 0; }
+  .scorer-list li { padding: 7px 0; border-top: 1px solid var(--border); font-size: 15px; color: var(--ink); }
+  .scorer-list li:first-child { border-top: 0; }
 </style>
 </head>
 <body>
@@ -322,6 +328,26 @@
           <h4>Rubric</h4>
           <div class="task-text" style="margin-bottom:12px;">Use this rubric when scoring 2nd grade Exhibitions of Learning.</div>
           <a class="work-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc6kCMa6qoNpo-fZoLhEB5Rwr_Lmadm6tmpoVCCR4OpD28SJw/viewform?usp=header" target="_blank" rel="noopener">Open Rubric</a>
+        </div>
+      </div>
+
+      <h4 class="scorer-heading">Exhibition Scorers by Classroom</h4>
+      <div class="scorer-grid">
+        <div class="subject-card scorer-card">
+          <h4>Carpenter</h4>
+          <ul class="scorer-list"><li>Cody Oppel</li><li>Sabrina</li><li>Kelly Morrison</li></ul>
+        </div>
+        <div class="subject-card scorer-card">
+          <h4>Arend</h4>
+          <ul class="scorer-list"><li>Anthony Trotter</li><li>Matt Gade</li><li>Jessica Carter</li></ul>
+        </div>
+        <div class="subject-card scorer-card">
+          <h4>Rivera</h4>
+          <ul class="scorer-list"><li>Christina Recktenwald</li><li>Kaila Gaitan</li></ul>
+        </div>
+        <div class="subject-card scorer-card">
+          <h4>Guelda</h4>
+          <ul class="scorer-list"><li>Britney Orme</li><li>Meagon Ford</li></ul>
         </div>
       </div>
     </div>
